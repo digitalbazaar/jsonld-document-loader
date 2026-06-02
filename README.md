@@ -36,7 +36,7 @@ TBD
 ### NPM
 
 ```sh
-npm install jsonld-document-loader
+npm install --save jsonld-document-loader
 ```
 
 ### Development
